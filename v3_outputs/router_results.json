@@ -1,0 +1,2201 @@
+{
+  "source": "Steiner, Peeters, Bizer (2026), Entity Matching using Decision Models. Published numerical trace replay only.",
+  "paper_url": "https://arxiv.org/abs/2610.34626",
+  "commit": "e8ca6853ba1d54fde79fa786b19aa89a53aa8a52",
+  "validation_count": 4500,
+  "validation_groups": 993,
+  "validation": {
+    "base_oof": {
+      "precision": 0.8426103646833013,
+      "recall": 0.878,
+      "f1": 0.8599412340842312,
+      "accuracy": 0.9682222222222222,
+      "fp": 82,
+      "fn": 61,
+      "tp": 439
+    },
+    "base_threshold": 0.40099705738790603,
+    "stacks_oof": {
+      "jev": {
+        "precision": 0.82,
+        "recall": 0.902,
+        "f1": 0.8590476190476191,
+        "accuracy": 0.9671111111111111,
+        "fp": 99,
+        "fn": 49,
+        "tp": 451,
+        "threshold": 0.32033801963002523,
+        "cost_mean": 2.7524933333333335e-05
+      },
+      "clef": {
+        "precision": 0.813953488372093,
+        "recall": 0.91,
+        "f1": 0.8593012275731823,
+        "accuracy": 0.9668888888888889,
+        "fp": 104,
+        "fn": 45,
+        "tp": 455,
+        "threshold": 0.2959209125484091,
+        "cost_mean": 0.00011492112000000001
+      },
+      "luna_decisions": {
+        "precision": 0.8333333333333334,
+        "recall": 0.91,
+        "f1": 0.869980879541109,
+        "accuracy": 0.9697777777777777,
+        "fp": 91,
+        "fn": 45,
+        "tp": 455,
+        "threshold": 0.3565118446169497,
+        "cost_mean": 4.793957777777778e-05
+      },
+      "clef_flash": {
+        "precision": 0.8471953578336557,
+        "recall": 0.876,
+        "f1": 0.8613569321533924,
+        "accuracy": 0.9686666666666667,
+        "fp": 79,
+        "fn": 62,
+        "tp": 438,
+        "threshold": 0.41458643860934263,
+        "cost_mean": 1.8195843999999996e-05
+      },
+      "kev": {
+        "precision": 0.8435114503816794,
+        "recall": 0.884,
+        "f1": 0.86328125,
+        "accuracy": 0.9688888888888889,
+        "fp": 82,
+        "fn": 58,
+        "tp": 442,
+        "threshold": 0.408546135055625,
+        "cost_mean": 1.5701195999999997e-05
+      }
+    },
+    "full_oof": {
+      "precision": 0.8451242829827916,
+      "recall": 0.884,
+      "f1": 0.8641251221896383,
+      "accuracy": 0.9691111111111111,
+      "fp": 81,
+      "fn": 58,
+      "tp": 442
+    },
+    "full_threshold": 0.4108672728593969,
+    "full_gate": {
+      "hi": 0.8705854795485016,
+      "lo": 0.2779049758338262
+    },
+    "full_selective_oof": {
+      "auto_positive": 310,
+      "positive_precision": 0.9516129032258065,
+      "positive_recall": 0.59,
+      "auto_negative": 3922,
+      "negative_precision": 0.9900560938296787,
+      "review": 268,
+      "coverage": 0.9404444444444444
+    }
+  },
+  "fixed_expert": "luna_decisions",
+  "primary": "pplx_v12",
+  "mean_cost_on_validation": {
+    "pplx_v12": 8.65676e-06,
+    "jev": 2.7524933333333335e-05,
+    "clef": 0.00011492112000000001,
+    "luna_decisions": 4.793957777777778e-05,
+    "clef_flash": 1.8195843999999996e-05,
+    "kev": 1.5701195999999997e-05
+  },
+  "paper_published_reference": {
+    "wdc_roberta_2024_unseen_f1": 0.6975,
+    "ditto_2026_unseen_f1": 0.7123,
+    "best_pplx_default_2026_unseen_f1": 0.8701,
+    "reported_best_cascade_2026_unseen_f1": 0.9153
+  },
+  "tests": {
+    "wdc-test2": {
+      "primary_calibrated": {
+        "precision": 0.8913934426229508,
+        "recall": 0.87,
+        "f1": 0.8805668016194332,
+        "accuracy": 0.9737777777777777,
+        "fp": 53,
+        "fn": 65,
+        "tp": 435,
+        "calls": 4500,
+        "extra_calls": 0,
+        "cost_usd_per_1k_pairs": 0.009779608888888888,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 17,
+        "expert_counts": {}
+      },
+      "primary_raw": {
+        "precision": 0.8809034907597536,
+        "recall": 0.858,
+        "f1": 0.8693009118541033,
+        "accuracy": 0.9713333333333334,
+        "fp": 58,
+        "fn": 71,
+        "tp": 429
+      },
+      "single_raw": {
+        "pplx_v12": {
+          "precision": 0.8809034907597536,
+          "recall": 0.858,
+          "f1": 0.8693009118541033,
+          "accuracy": 0.9713333333333334,
+          "fp": 58,
+          "fn": 71,
+          "tp": 429,
+          "cost_usd_per_1k_pairs": 0.009779608888888888,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 17
+        },
+        "jev": {
+          "precision": 0.8588957055214724,
+          "recall": 0.84,
+          "f1": 0.8493427704752275,
+          "accuracy": 0.9668888888888889,
+          "fp": 69,
+          "fn": 80,
+          "tp": 420,
+          "cost_usd_per_1k_pairs": 0.03005772,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 4
+        },
+        "clef": {
+          "precision": 0.8617886178861789,
+          "recall": 0.848,
+          "f1": 0.8548387096774194,
+          "accuracy": 0.968,
+          "fp": 68,
+          "fn": 76,
+          "tp": 424,
+          "cost_usd_per_1k_pairs": 0.12839530666666665,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 2
+        },
+        "luna_decisions": {
+          "precision": 0.8628230616302187,
+          "recall": 0.868,
+          "f1": 0.8654037886340977,
+          "accuracy": 0.97,
+          "fp": 69,
+          "fn": 66,
+          "tp": 434,
+          "cost_usd_per_1k_pairs": 0.053312622222222224,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 9
+        },
+        "clef_flash": {
+          "precision": 0.6024096385542169,
+          "recall": 0.9,
+          "f1": 0.7217321571772254,
+          "accuracy": 0.9228888888888889,
+          "fp": 297,
+          "fn": 50,
+          "tp": 450,
+          "cost_usd_per_1k_pairs": 0.02032925688888889,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "kev": {
+          "precision": 0.6608187134502924,
+          "recall": 0.904,
+          "f1": 0.7635135135135135,
+          "accuracy": 0.9377777777777778,
+          "fp": 232,
+          "fn": 48,
+          "tp": 452,
+          "cost_usd_per_1k_pairs": 0.018059178666666665,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 2
+        },
+        "argon4": {
+          "precision": 0.9281183932346723,
+          "recall": 0.878,
+          "f1": 0.9023638232271326,
+          "accuracy": 0.9788888888888889,
+          "fp": 34,
+          "fn": 61,
+          "tp": 439,
+          "cost_usd_per_1k_pairs": 0.8042991111111111,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 3
+        }
+      },
+      "routes": {
+        "0.05": {
+          "confidence": {
+            "precision": 0.8637236084452975,
+            "recall": 0.9,
+            "f1": 0.881488736532811,
+            "accuracy": 0.9731111111111111,
+            "fp": 71,
+            "fn": 50,
+            "tp": 450,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.012173697777777777,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "luna_decisions": 225
+            }
+          },
+          "gain": {
+            "precision": 0.8732943469785575,
+            "recall": 0.896,
+            "f1": 0.8845014807502468,
+            "accuracy": 0.974,
+            "fp": 65,
+            "fn": 52,
+            "tp": 448,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.011797505333333335,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "jev": 73,
+              "clef_flash": 15,
+              "luna_decisions": 98,
+              "kev": 18,
+              "clef": 21
+            }
+          },
+          "costaware": {
+            "precision": 0.8804780876494024,
+            "recall": 0.884,
+            "f1": 0.8822355289421158,
+            "accuracy": 0.9737777777777777,
+            "fp": 60,
+            "fn": 58,
+            "tp": 442,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.011040321777777777,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "kev": 47,
+              "jev": 84,
+              "clef_flash": 56,
+              "luna_decisions": 38
+            }
+          },
+          "random_mean": {
+            "f1": 0.8795231663470748,
+            "precision": 0.8890498449019255,
+            "recall": 0.8702,
+            "cost_usd_per_1k_pairs": 0.012477786666666666
+          },
+          "frontier_confidence": {
+            "precision": 0.9219712525667351,
+            "recall": 0.898,
+            "f1": 0.9098277608915907,
+            "accuracy": 0.9802222222222222,
+            "fp": 38,
+            "fn": 51,
+            "tp": 449,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.05857694222222221,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17
+          },
+          "frontier_risk": {
+            "precision": 0.9222689075630253,
+            "recall": 0.878,
+            "f1": 0.8995901639344263,
+            "accuracy": 0.9782222222222222,
+            "fp": 37,
+            "fn": 61,
+            "tp": 439,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.05828338666666665,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 18
+          }
+        },
+        "0.1": {
+          "confidence": {
+            "precision": 0.8634615384615385,
+            "recall": 0.898,
+            "f1": 0.8803921568627451,
+            "accuracy": 0.9728888888888889,
+            "fp": 71,
+            "fn": 51,
+            "tp": 449,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.014710342222222223,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "luna_decisions": 450
+            }
+          },
+          "gain": {
+            "precision": 0.8742632612966601,
+            "recall": 0.89,
+            "f1": 0.8820614469772051,
+            "accuracy": 0.9735555555555555,
+            "fp": 64,
+            "fn": 55,
+            "tp": 445,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.014290623999999998,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "jev": 167,
+              "clef_flash": 43,
+              "luna_decisions": 129,
+              "kev": 45,
+              "clef": 66
+            }
+          },
+          "costaware": {
+            "precision": 0.876984126984127,
+            "recall": 0.884,
+            "f1": 0.8804780876494024,
+            "accuracy": 0.9733333333333334,
+            "fp": 62,
+            "fn": 58,
+            "tp": 442,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.012381907999999999,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "jev": 179,
+              "clef_flash": 104,
+              "luna_decisions": 61,
+              "kev": 104,
+              "clef": 2
+            }
+          },
+          "random_mean": {
+            "f1": 0.881080665659022,
+            "precision": 0.8895293868592207,
+            "recall": 0.8728,
+            "cost_usd_per_1k_pairs": 0.01502699111111111
+          },
+          "frontier_confidence": {
+            "precision": 0.9213250517598344,
+            "recall": 0.89,
+            "f1": 0.9053916581892166,
+            "accuracy": 0.9793333333333333,
+            "fp": 38,
+            "fn": 55,
+            "tp": 445,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.10632160888888889,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17
+          },
+          "frontier_risk": {
+            "precision": 0.9302325581395349,
+            "recall": 0.88,
+            "f1": 0.9044193216855088,
+            "accuracy": 0.9793333333333333,
+            "fp": 33,
+            "fn": 60,
+            "tp": 440,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.10416538666666667,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 18
+          }
+        },
+        "0.2": {
+          "confidence": {
+            "precision": 0.8634615384615385,
+            "recall": 0.898,
+            "f1": 0.8803921568627451,
+            "accuracy": 0.9728888888888889,
+            "fp": 71,
+            "fn": 51,
+            "tp": 449,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.020539986666666663,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 19,
+            "expert_counts": {
+              "luna_decisions": 900
+            }
+          },
+          "gain": {
+            "precision": 0.8745098039215686,
+            "recall": 0.892,
+            "f1": 0.8831683168316832,
+            "accuracy": 0.9737777777777777,
+            "fp": 64,
+            "fn": 54,
+            "tp": 446,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.019650532,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "jev": 292,
+              "clef_flash": 166,
+              "luna_decisions": 187,
+              "kev": 91,
+              "clef": 164
+            }
+          },
+          "costaware": {
+            "precision": 0.8772277227722772,
+            "recall": 0.886,
+            "f1": 0.881592039800995,
+            "accuracy": 0.9735555555555555,
+            "fp": 62,
+            "fn": 57,
+            "tp": 443,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.015248030222222222,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17,
+            "expert_counts": {
+              "jev": 325,
+              "clef_flash": 253,
+              "luna_decisions": 104,
+              "kev": 200,
+              "clef": 18
+            }
+          },
+          "random_mean": {
+            "f1": 0.8809577016745271,
+            "precision": 0.8857830514093894,
+            "recall": 0.8762000000000001,
+            "cost_usd_per_1k_pairs": 0.02048987111111111
+          },
+          "frontier_confidence": {
+            "precision": 0.921161825726141,
+            "recall": 0.888,
+            "f1": 0.9042769857433809,
+            "accuracy": 0.9791111111111112,
+            "fp": 38,
+            "fn": 56,
+            "tp": 444,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.19564738666666667,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 17
+          },
+          "frontier_risk": {
+            "precision": 0.9285714285714286,
+            "recall": 0.884,
+            "f1": 0.9057377049180327,
+            "accuracy": 0.9795555555555555,
+            "fp": 34,
+            "fn": 58,
+            "tp": 442,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.19209138666666667,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 18
+          }
+        },
+        "0.4": {
+          "confidence": {
+            "precision": 0.8634615384615385,
+            "recall": 0.898,
+            "f1": 0.8803921568627451,
+            "accuracy": 0.9728888888888889,
+            "fp": 71,
+            "fn": 51,
+            "tp": 449,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.03206800888888889,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 21,
+            "expert_counts": {
+              "luna_decisions": 1800
+            }
+          },
+          "gain": {
+            "precision": 0.8745098039215686,
+            "recall": 0.892,
+            "f1": 0.8831683168316832,
+            "accuracy": 0.9737777777777777,
+            "fp": 64,
+            "fn": 54,
+            "tp": 446,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.04302636533333334,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 18,
+            "expert_counts": {
+              "jev": 458,
+              "clef_flash": 257,
+              "luna_decisions": 272,
+              "kev": 132,
+              "clef": 681
+            }
+          },
+          "costaware": {
+            "precision": 0.8772277227722772,
+            "recall": 0.886,
+            "f1": 0.881592039800995,
+            "accuracy": 0.9735555555555555,
+            "fp": 62,
+            "fn": 57,
+            "tp": 443,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.02478639066666667,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 18,
+            "expert_counts": {
+              "jev": 591,
+              "clef_flash": 661,
+              "luna_decisions": 209,
+              "kev": 206,
+              "clef": 133
+            }
+          },
+          "random_mean": {
+            "f1": 0.8802614159021489,
+            "precision": 0.8805356973994701,
+            "recall": 0.8800000000000001,
+            "cost_usd_per_1k_pairs": 0.031067768888888892
+          },
+          "frontier_confidence": {
+            "precision": 0.921161825726141,
+            "recall": 0.888,
+            "f1": 0.9042769857433809,
+            "accuracy": 0.9791111111111112,
+            "fp": 38,
+            "fn": 56,
+            "tp": 444,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.3571811644444444,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 19
+          },
+          "frontier_risk": {
+            "precision": 0.9285714285714286,
+            "recall": 0.884,
+            "f1": 0.9057377049180327,
+            "accuracy": 0.9795555555555555,
+            "fp": 34,
+            "fn": 58,
+            "tp": 442,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.3423842755555555,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 19
+          }
+        }
+      },
+      "full_ensemble": {
+        "precision": 0.8745019920318725,
+        "recall": 0.878,
+        "f1": 0.8762475049900199,
+        "accuracy": 0.9724444444444444,
+        "fp": 63,
+        "fn": 61,
+        "tp": 439,
+        "calls": 27000,
+        "extra_calls": 22500,
+        "cost_usd_per_1k_pairs": 0.25993369333333327,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 34,
+        "selective": {
+          "auto_positive": 290,
+          "positive_precision": 0.9655172413793104,
+          "positive_recall": 0.56,
+          "auto_negative": 3951,
+          "negative_precision": 0.9908883826879271,
+          "review": 259,
+          "coverage": 0.9424444444444444
+        },
+        "brier": 0.020167181257039115
+      },
+      "gain_vs_confidence_f1_ci_20pct": [
+        -0.0057877036620746945,
+        0.011411402348439164
+      ]
+    },
+    "wdc-test3": {
+      "primary_calibrated": {
+        "precision": 0.8913934426229508,
+        "recall": 0.87,
+        "f1": 0.8805668016194332,
+        "accuracy": 0.9737777777777777,
+        "fp": 53,
+        "fn": 65,
+        "tp": 435,
+        "calls": 4500,
+        "extra_calls": 0,
+        "cost_usd_per_1k_pairs": 0.009779608888888888,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 0,
+        "expert_counts": {}
+      },
+      "primary_raw": {
+        "precision": 0.8809034907597536,
+        "recall": 0.858,
+        "f1": 0.8693009118541033,
+        "accuracy": 0.9713333333333334,
+        "fp": 58,
+        "fn": 71,
+        "tp": 429
+      },
+      "single_raw": {
+        "pplx_v12": {
+          "precision": 0.8809034907597536,
+          "recall": 0.858,
+          "f1": 0.8693009118541033,
+          "accuracy": 0.9713333333333334,
+          "fp": 58,
+          "fn": 71,
+          "tp": 429,
+          "cost_usd_per_1k_pairs": 0.009779608888888888,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "jev": {
+          "precision": 0.8608870967741935,
+          "recall": 0.854,
+          "f1": 0.857429718875502,
+          "accuracy": 0.9684444444444444,
+          "fp": 69,
+          "fn": 73,
+          "tp": 427,
+          "cost_usd_per_1k_pairs": 0.03005772,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 2
+        },
+        "clef": {
+          "precision": 0.8617886178861789,
+          "recall": 0.848,
+          "f1": 0.8548387096774194,
+          "accuracy": 0.968,
+          "fp": 68,
+          "fn": 76,
+          "tp": 424,
+          "cost_usd_per_1k_pairs": 0.12839530666666665,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 1
+        },
+        "luna_decisions": {
+          "precision": 0.8628230616302187,
+          "recall": 0.868,
+          "f1": 0.8654037886340977,
+          "accuracy": 0.97,
+          "fp": 69,
+          "fn": 66,
+          "tp": 434,
+          "cost_usd_per_1k_pairs": 0.053312622222222224,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 10
+        },
+        "clef_flash": {
+          "precision": 0.6024096385542169,
+          "recall": 0.9,
+          "f1": 0.7217321571772254,
+          "accuracy": 0.9228888888888889,
+          "fp": 297,
+          "fn": 50,
+          "tp": 450,
+          "cost_usd_per_1k_pairs": 0.02032925688888889,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 3
+        },
+        "kev": {
+          "precision": 0.6603498542274052,
+          "recall": 0.906,
+          "f1": 0.7639123102866779,
+          "accuracy": 0.9377777777777778,
+          "fp": 233,
+          "fn": 47,
+          "tp": 453,
+          "cost_usd_per_1k_pairs": 0.018059178666666665,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "argon4": {
+          "precision": 0.9251559251559252,
+          "recall": 0.89,
+          "f1": 0.9072375127420998,
+          "accuracy": 0.9797777777777777,
+          "fp": 36,
+          "fn": 55,
+          "tp": 445,
+          "cost_usd_per_1k_pairs": 0.8048013333333333,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 8
+        }
+      },
+      "routes": {
+        "0.05": {
+          "confidence": {
+            "precision": 0.8637236084452975,
+            "recall": 0.9,
+            "f1": 0.881488736532811,
+            "accuracy": 0.9731111111111111,
+            "fp": 71,
+            "fn": 50,
+            "tp": 450,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.012173697777777777,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "luna_decisions": 225
+            }
+          },
+          "gain": {
+            "precision": 0.8732943469785575,
+            "recall": 0.896,
+            "f1": 0.8845014807502468,
+            "accuracy": 0.974,
+            "fp": 65,
+            "fn": 52,
+            "tp": 448,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.011797505333333335,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 73,
+              "clef_flash": 15,
+              "luna_decisions": 98,
+              "kev": 18,
+              "clef": 21
+            }
+          },
+          "costaware": {
+            "precision": 0.8804780876494024,
+            "recall": 0.884,
+            "f1": 0.8822355289421158,
+            "accuracy": 0.9737777777777777,
+            "fp": 60,
+            "fn": 58,
+            "tp": 442,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.011040321777777777,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "kev": 47,
+              "jev": 84,
+              "clef_flash": 56,
+              "luna_decisions": 38
+            }
+          },
+          "random_mean": {
+            "f1": 0.8795231663470748,
+            "precision": 0.8890498449019255,
+            "recall": 0.8702,
+            "cost_usd_per_1k_pairs": 0.012477786666666666
+          },
+          "frontier_confidence": {
+            "precision": 0.9207317073170732,
+            "recall": 0.906,
+            "f1": 0.9133064516129032,
+            "accuracy": 0.9808888888888889,
+            "fp": 39,
+            "fn": 47,
+            "tp": 453,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.05781916444444443,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1
+          },
+          "frontier_risk": {
+            "precision": 0.9173553719008265,
+            "recall": 0.888,
+            "f1": 0.9024390243902439,
+            "accuracy": 0.9786666666666667,
+            "fp": 40,
+            "fn": 56,
+            "tp": 444,
+            "calls": 4725,
+            "extra_calls": 225,
+            "cost_usd_per_1k_pairs": 0.05754671999999999,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1
+          }
+        },
+        "0.1": {
+          "confidence": {
+            "precision": 0.8634615384615385,
+            "recall": 0.898,
+            "f1": 0.8803921568627451,
+            "accuracy": 0.9728888888888889,
+            "fp": 71,
+            "fn": 51,
+            "tp": 449,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.014710342222222223,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1,
+            "expert_counts": {
+              "luna_decisions": 450
+            }
+          },
+          "gain": {
+            "precision": 0.8742632612966601,
+            "recall": 0.89,
+            "f1": 0.8820614469772051,
+            "accuracy": 0.9735555555555555,
+            "fp": 64,
+            "fn": 55,
+            "tp": 445,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.014290623999999998,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 167,
+              "clef_flash": 43,
+              "luna_decisions": 129,
+              "kev": 45,
+              "clef": 66
+            }
+          },
+          "costaware": {
+            "precision": 0.876984126984127,
+            "recall": 0.884,
+            "f1": 0.8804780876494024,
+            "accuracy": 0.9733333333333334,
+            "fp": 62,
+            "fn": 58,
+            "tp": 442,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.012381907999999999,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 179,
+              "clef_flash": 104,
+              "luna_decisions": 61,
+              "kev": 104,
+              "clef": 2
+            }
+          },
+          "random_mean": {
+            "f1": 0.881080665659022,
+            "precision": 0.8895293868592207,
+            "recall": 0.8728,
+            "cost_usd_per_1k_pairs": 0.01502699111111111
+          },
+          "frontier_confidence": {
+            "precision": 0.9185336048879837,
+            "recall": 0.902,
+            "f1": 0.9101917255297679,
+            "accuracy": 0.9802222222222222,
+            "fp": 40,
+            "fn": 49,
+            "tp": 451,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.1041738311111111,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1
+          },
+          "frontier_risk": {
+            "precision": 0.9270833333333334,
+            "recall": 0.89,
+            "f1": 0.9081632653061225,
+            "accuracy": 0.98,
+            "fp": 35,
+            "fn": 55,
+            "tp": 445,
+            "calls": 4950,
+            "extra_calls": 450,
+            "cost_usd_per_1k_pairs": 0.10229872,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1
+          }
+        },
+        "0.2": {
+          "confidence": {
+            "precision": 0.8634615384615385,
+            "recall": 0.898,
+            "f1": 0.8803921568627451,
+            "accuracy": 0.9728888888888889,
+            "fp": 71,
+            "fn": 51,
+            "tp": 449,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.020539986666666663,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1,
+            "expert_counts": {
+              "luna_decisions": 900
+            }
+          },
+          "gain": {
+            "precision": 0.8745098039215686,
+            "recall": 0.892,
+            "f1": 0.8831683168316832,
+            "accuracy": 0.9737777777777777,
+            "fp": 64,
+            "fn": 54,
+            "tp": 446,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.019650532,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 292,
+              "clef_flash": 166,
+              "luna_decisions": 187,
+              "kev": 91,
+              "clef": 164
+            }
+          },
+          "costaware": {
+            "precision": 0.8772277227722772,
+            "recall": 0.886,
+            "f1": 0.881592039800995,
+            "accuracy": 0.9735555555555555,
+            "fp": 62,
+            "fn": 57,
+            "tp": 443,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.015248030222222222,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 325,
+              "clef_flash": 253,
+              "luna_decisions": 104,
+              "kev": 200,
+              "clef": 18
+            }
+          },
+          "random_mean": {
+            "f1": 0.8809577016745271,
+            "precision": 0.8857830514093894,
+            "recall": 0.8762000000000001,
+            "cost_usd_per_1k_pairs": 0.02048987111111111
+          },
+          "frontier_confidence": {
+            "precision": 0.9183673469387755,
+            "recall": 0.9,
+            "f1": 0.9090909090909091,
+            "accuracy": 0.98,
+            "fp": 40,
+            "fn": 50,
+            "tp": 450,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.19421072,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 3
+          },
+          "frontier_risk": {
+            "precision": 0.9256198347107438,
+            "recall": 0.896,
+            "f1": 0.9105691056910569,
+            "accuracy": 0.9804444444444445,
+            "fp": 36,
+            "fn": 52,
+            "tp": 448,
+            "calls": 5400,
+            "extra_calls": 900,
+            "cost_usd_per_1k_pairs": 0.19090916444444447,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1
+          }
+        },
+        "0.4": {
+          "confidence": {
+            "precision": 0.8634615384615385,
+            "recall": 0.898,
+            "f1": 0.8803921568627451,
+            "accuracy": 0.9728888888888889,
+            "fp": 71,
+            "fn": 51,
+            "tp": 449,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.03206800888888889,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 3,
+            "expert_counts": {
+              "luna_decisions": 1800
+            }
+          },
+          "gain": {
+            "precision": 0.8745098039215686,
+            "recall": 0.892,
+            "f1": 0.8831683168316832,
+            "accuracy": 0.9737777777777777,
+            "fp": 64,
+            "fn": 54,
+            "tp": 446,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.04302636533333334,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 458,
+              "clef_flash": 257,
+              "luna_decisions": 272,
+              "kev": 132,
+              "clef": 681
+            }
+          },
+          "costaware": {
+            "precision": 0.8772277227722772,
+            "recall": 0.886,
+            "f1": 0.881592039800995,
+            "accuracy": 0.9735555555555555,
+            "fp": 62,
+            "fn": 57,
+            "tp": 443,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.02478639066666667,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 591,
+              "clef_flash": 661,
+              "luna_decisions": 209,
+              "kev": 206,
+              "clef": 133
+            }
+          },
+          "random_mean": {
+            "f1": 0.8802614159021489,
+            "precision": 0.8805356973994701,
+            "recall": 0.8800000000000001,
+            "cost_usd_per_1k_pairs": 0.031067768888888892
+          },
+          "frontier_confidence": {
+            "precision": 0.9183673469387755,
+            "recall": 0.9,
+            "f1": 0.9090909090909091,
+            "accuracy": 0.98,
+            "fp": 40,
+            "fn": 50,
+            "tp": 450,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.35626449777777774,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 5
+          },
+          "frontier_risk": {
+            "precision": 0.9256198347107438,
+            "recall": 0.896,
+            "f1": 0.9105691056910569,
+            "accuracy": 0.9804444444444445,
+            "fp": 36,
+            "fn": 52,
+            "tp": 448,
+            "calls": 6300,
+            "extra_calls": 1800,
+            "cost_usd_per_1k_pairs": 0.34126871999999997,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 4
+          }
+        }
+      },
+      "full_ensemble": {
+        "precision": 0.8762475049900199,
+        "recall": 0.878,
+        "f1": 0.8771228771228772,
+        "accuracy": 0.9726666666666667,
+        "fp": 62,
+        "fn": 61,
+        "tp": 439,
+        "calls": 27000,
+        "extra_calls": 22500,
+        "cost_usd_per_1k_pairs": 0.25993369333333327,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 16,
+        "selective": {
+          "auto_positive": 291,
+          "positive_precision": 0.9656357388316151,
+          "positive_recall": 0.562,
+          "auto_negative": 3950,
+          "negative_precision": 0.9908860759493671,
+          "review": 259,
+          "coverage": 0.9424444444444444
+        },
+        "brier": 0.02015775159995231
+      },
+      "gain_vs_confidence_f1_ci_20pct": [
+        -0.0057877036620746945,
+        0.011411402348439164
+      ]
+    },
+    "billiger-de-test2": {
+      "primary_calibrated": {
+        "precision": 0.5795246800731262,
+        "recall": 0.9109195402298851,
+        "f1": 0.7083798882681565,
+        "accuracy": 0.9413087474702047,
+        "fp": 230,
+        "fn": 31,
+        "tp": 317,
+        "calls": 4447,
+        "extra_calls": 0,
+        "cost_usd_per_1k_pairs": 0.012015516078255004,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 0,
+        "expert_counts": {}
+      },
+      "primary_raw": {
+        "precision": 0.6164948453608248,
+        "recall": 0.8591954022988506,
+        "f1": 0.7178871548619448,
+        "accuracy": 0.9471553856532494,
+        "fp": 186,
+        "fn": 49,
+        "tp": 299
+      },
+      "single_raw": {
+        "pplx_v12": {
+          "precision": 0.6164948453608248,
+          "recall": 0.8591954022988506,
+          "f1": 0.7178871548619448,
+          "accuracy": 0.9471553856532494,
+          "fp": 186,
+          "fn": 49,
+          "tp": 299,
+          "cost_usd_per_1k_pairs": 0.012015516078255004,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "jev": {
+          "precision": 0.6185567010309279,
+          "recall": 0.8620689655172413,
+          "f1": 0.7202881152460985,
+          "accuracy": 0.9476051270519451,
+          "fp": 185,
+          "fn": 48,
+          "tp": 300,
+          "cost_usd_per_1k_pairs": 0.03611100876995728,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 4
+        },
+        "clef": {
+          "precision": 0.5717092337917485,
+          "recall": 0.8362068965517241,
+          "f1": 0.6791131855309218,
+          "accuracy": 0.9381605576793344,
+          "fp": 218,
+          "fn": 57,
+          "tp": 291,
+          "cost_usd_per_1k_pairs": 0.15522619293906004,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "luna_decisions": {
+          "precision": 0.5478991596638656,
+          "recall": 0.9367816091954023,
+          "f1": 0.6914103923647932,
+          "accuracy": 0.9345626264897684,
+          "fp": 269,
+          "fn": 22,
+          "tp": 326,
+          "cost_usd_per_1k_pairs": 0.0650552057566899,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "clef_flash": {
+          "precision": 0.28858447488584477,
+          "recall": 0.9080459770114943,
+          "f1": 0.437976437976438,
+          "accuracy": 0.8176298628288734,
+          "fp": 779,
+          "fn": 32,
+          "tp": 316,
+          "cost_usd_per_1k_pairs": 0.024577480548684506,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "kev": {
+          "precision": 0.37876960193003617,
+          "recall": 0.9022988505747126,
+          "f1": 0.5335598980458793,
+          "accuracy": 0.8765459860580166,
+          "fp": 515,
+          "fn": 34,
+          "tp": 314,
+          "cost_usd_per_1k_pairs": 0.022754583764335506,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 1
+        },
+        "argon4": {
+          "precision": 0.6748971193415638,
+          "recall": 0.9425287356321839,
+          "f1": 0.7865707434052758,
+          "accuracy": 0.9599730155160783,
+          "fp": 158,
+          "fn": 20,
+          "tp": 328,
+          "cost_usd_per_1k_pairs": 0.8937431976613448,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 1
+        }
+      },
+      "routes": {
+        "0.05": {
+          "confidence": {
+            "precision": 0.5323624595469255,
+            "recall": 0.9454022988505747,
+            "f1": 0.6811594202898551,
+            "accuracy": 0.9307398246008545,
+            "fp": 289,
+            "fn": 19,
+            "tp": 329,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.015128738475376659,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "luna_decisions": 222
+            }
+          },
+          "gain": {
+            "precision": 0.5355371900826447,
+            "recall": 0.9310344827586207,
+            "f1": 0.6799580272822665,
+            "accuracy": 0.9314144366988981,
+            "fp": 281,
+            "fn": 24,
+            "tp": 324,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.014709830447492694,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 45,
+              "clef_flash": 22,
+              "luna_decisions": 127,
+              "kev": 6,
+              "clef": 22
+            }
+          },
+          "costaware": {
+            "precision": 0.5642857142857143,
+            "recall": 0.9080459770114943,
+            "f1": 0.6960352422907489,
+            "accuracy": 0.9379356869799865,
+            "fp": 244,
+            "fn": 32,
+            "tp": 316,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.013544091297503936,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "kev": 48,
+              "luna_decisions": 31,
+              "clef_flash": 63,
+              "jev": 80
+            }
+          },
+          "random_mean": {
+            "f1": 0.7062761251287771,
+            "precision": 0.5762554665778998,
+            "recall": 0.9120689655172415,
+            "cost_usd_per_1k_pairs": 0.015269199460310324
+          },
+          "frontier_confidence": {
+            "precision": 0.6124763705103969,
+            "recall": 0.9310344827586207,
+            "f1": 0.7388825541619156,
+            "accuracy": 0.9485046098493366,
+            "fp": 205,
+            "fn": 24,
+            "tp": 324,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.0660211378457387,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0
+          },
+          "frontier_risk": {
+            "precision": 0.6267190569744597,
+            "recall": 0.9166666666666666,
+            "f1": 0.7444574095682613,
+            "accuracy": 0.9507533168428154,
+            "fp": 190,
+            "fn": 29,
+            "tp": 319,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.062369687429727906,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0
+          }
+        },
+        "0.1": {
+          "confidence": {
+            "precision": 0.5272435897435898,
+            "recall": 0.9454022988505747,
+            "f1": 0.676954732510288,
+            "accuracy": 0.9293906004047673,
+            "fp": 295,
+            "fn": 19,
+            "tp": 329,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.0183551382954801,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "luna_decisions": 445
+            }
+          },
+          "gain": {
+            "precision": 0.5346534653465347,
+            "recall": 0.9310344827586207,
+            "f1": 0.6792452830188679,
+            "accuracy": 0.9311895659995503,
+            "fp": 282,
+            "fn": 24,
+            "tp": 324,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.01751156554980886,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 98,
+              "clef_flash": 85,
+              "luna_decisions": 168,
+              "kev": 31,
+              "clef": 63
+            }
+          },
+          "costaware": {
+            "precision": 0.5612788632326821,
+            "recall": 0.9080459770114943,
+            "f1": 0.6937431394072447,
+            "accuracy": 0.9372610748819429,
+            "fp": 247,
+            "fn": 32,
+            "tp": 316,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.015139890263098716,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "clef_flash": 159,
+              "jev": 133,
+              "luna_decisions": 59,
+              "kev": 92,
+              "clef": 2
+            }
+          },
+          "random_mean": {
+            "f1": 0.7047454461944025,
+            "precision": 0.573094297054072,
+            "recall": 0.9149425287356323,
+            "cost_usd_per_1k_pairs": 0.01859221722509557
+          },
+          "frontier_confidence": {
+            "precision": 0.654690618762475,
+            "recall": 0.9425287356321839,
+            "f1": 0.7726737338044759,
+            "accuracy": 0.9565999550258601,
+            "fp": 173,
+            "fn": 20,
+            "tp": 328,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.11668608050371038,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0
+          },
+          "frontier_risk": {
+            "precision": 0.6779661016949152,
+            "recall": 0.9195402298850575,
+            "f1": 0.7804878048780488,
+            "accuracy": 0.9595232741173825,
+            "fp": 152,
+            "fn": 28,
+            "tp": 320,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.11447312795142793,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0
+          }
+        },
+        "0.2": {
+          "confidence": {
+            "precision": 0.5272435897435898,
+            "recall": 0.9454022988505747,
+            "f1": 0.676954732510288,
+            "accuracy": 0.9293906004047673,
+            "fp": 295,
+            "fn": 19,
+            "tp": 329,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.02511924893186418,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "luna_decisions": 889
+            }
+          },
+          "gain": {
+            "precision": 0.5338842975206611,
+            "recall": 0.9281609195402298,
+            "f1": 0.6778593913955928,
+            "accuracy": 0.9309646953002024,
+            "fp": 282,
+            "fn": 25,
+            "tp": 323,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.02517187002473578,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 165,
+              "clef_flash": 235,
+              "luna_decisions": 204,
+              "kev": 78,
+              "clef": 207
+            }
+          },
+          "costaware": {
+            "precision": 0.5604982206405694,
+            "recall": 0.9051724137931034,
+            "f1": 0.6923076923076923,
+            "accuracy": 0.937036204182595,
+            "fp": 247,
+            "fn": 33,
+            "tp": 315,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.018870427704070162,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "clef_flash": 359,
+              "jev": 228,
+              "luna_decisions": 111,
+              "kev": 176,
+              "clef": 15
+            }
+          },
+          "random_mean": {
+            "f1": 0.7014226822005311,
+            "precision": 0.5673885118721348,
+            "recall": 0.9183908045977012,
+            "cost_usd_per_1k_pairs": 0.024931801214301778
+          },
+          "frontier_confidence": {
+            "precision": 0.6686991869918699,
+            "recall": 0.9454022988505747,
+            "f1": 0.7833333333333333,
+            "accuracy": 0.9590735327186868,
+            "fp": 163,
+            "fn": 19,
+            "tp": 329,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.21927186867551157,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0
+          },
+          "frontier_risk": {
+            "precision": 0.6756198347107438,
+            "recall": 0.9396551724137931,
+            "f1": 0.7860576923076923,
+            "accuracy": 0.9599730155160783,
+            "fp": 157,
+            "fn": 21,
+            "tp": 327,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.2144241061389701,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0
+          }
+        },
+        "0.4": {
+          "confidence": {
+            "precision": 0.5272435897435898,
+            "recall": 0.9454022988505747,
+            "f1": 0.676954732510288,
+            "accuracy": 0.9293906004047673,
+            "fp": 295,
+            "fn": 19,
+            "tp": 329,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.03912095794917922,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "luna_decisions": 1779
+            }
+          },
+          "gain": {
+            "precision": 0.5338842975206611,
+            "recall": 0.9281609195402298,
+            "f1": 0.6778593913955928,
+            "accuracy": 0.9309646953002024,
+            "fp": 282,
+            "fn": 25,
+            "tp": 323,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.045589785923094234,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "jev": 295,
+              "clef_flash": 356,
+              "luna_decisions": 442,
+              "kev": 126,
+              "clef": 560
+            }
+          },
+          "costaware": {
+            "precision": 0.5604982206405694,
+            "recall": 0.9051724137931034,
+            "f1": 0.6923076923076923,
+            "accuracy": 0.937036204182595,
+            "fp": 247,
+            "fn": 33,
+            "tp": 315,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.032894866201933895,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0,
+            "expert_counts": {
+              "clef_flash": 680,
+              "jev": 371,
+              "luna_decisions": 337,
+              "kev": 197,
+              "clef": 194
+            }
+          },
+          "random_mean": {
+            "f1": 0.6967477045264688,
+            "precision": 0.5587505955443717,
+            "recall": 0.925287356321839,
+            "cost_usd_per_1k_pairs": 0.03798597481448167
+          },
+          "frontier_confidence": {
+            "precision": 0.6680244399185336,
+            "recall": 0.9425287356321839,
+            "f1": 0.7818831942789034,
+            "accuracy": 0.9588486620193388,
+            "fp": 163,
+            "fn": 20,
+            "tp": 328,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.40420575668990333,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 0
+          },
+          "frontier_risk": {
+            "precision": 0.6742268041237114,
+            "recall": 0.9396551724137931,
+            "f1": 0.7851140456182473,
+            "accuracy": 0.9597481448167304,
+            "fp": 158,
+            "fn": 21,
+            "tp": 327,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.39785158533843035,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 1
+          }
+        }
+      },
+      "full_ensemble": {
+        "precision": 0.5694200351493849,
+        "recall": 0.9310344827586207,
+        "f1": 0.7066521264994547,
+        "accuracy": 0.9395097818754217,
+        "fp": 245,
+        "fn": 24,
+        "tp": 324,
+        "calls": 26682,
+        "extra_calls": 22235,
+        "cost_usd_per_1k_pairs": 0.31573998785698226,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 5,
+        "selective": {
+          "auto_positive": 253,
+          "positive_precision": 0.8260869565217391,
+          "positive_recall": 0.6005747126436781,
+          "auto_negative": 3786,
+          "negative_precision": 0.9963021658742737,
+          "review": 408,
+          "coverage": 0.908252754666067
+        },
+        "brier": 0.03818475658127553
+      },
+      "gain_vs_confidence_f1_ci_20pct": [
+        -0.0074677746293026395,
+        0.009511286176505828
+      ]
+    },
+    "billiger-de-test3": {
+      "primary_calibrated": {
+        "precision": 0.5795246800731262,
+        "recall": 0.9109195402298851,
+        "f1": 0.7083798882681565,
+        "accuracy": 0.9413087474702047,
+        "fp": 230,
+        "fn": 31,
+        "tp": 317,
+        "calls": 4447,
+        "extra_calls": 0,
+        "cost_usd_per_1k_pairs": 0.012015516078255004,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 74,
+        "expert_counts": {}
+      },
+      "primary_raw": {
+        "precision": 0.6164948453608248,
+        "recall": 0.8591954022988506,
+        "f1": 0.7178871548619448,
+        "accuracy": 0.9471553856532494,
+        "fp": 186,
+        "fn": 49,
+        "tp": 299
+      },
+      "single_raw": {
+        "pplx_v12": {
+          "precision": 0.6164948453608248,
+          "recall": 0.8591954022988506,
+          "f1": 0.7178871548619448,
+          "accuracy": 0.9471553856532494,
+          "fp": 186,
+          "fn": 49,
+          "tp": 299,
+          "cost_usd_per_1k_pairs": 0.012015516078255004,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 74
+        },
+        "jev": {
+          "precision": 0.6229508196721312,
+          "recall": 0.8735632183908046,
+          "f1": 0.7272727272727273,
+          "accuracy": 0.9487294805486846,
+          "fp": 184,
+          "fn": 44,
+          "tp": 304,
+          "cost_usd_per_1k_pairs": 0.03611100876995728,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "clef": {
+          "precision": 0.5717092337917485,
+          "recall": 0.8362068965517241,
+          "f1": 0.6791131855309218,
+          "accuracy": 0.9381605576793344,
+          "fp": 218,
+          "fn": 57,
+          "tp": 291,
+          "cost_usd_per_1k_pairs": 0.15522619293906004,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 2
+        },
+        "luna_decisions": {
+          "precision": 0.5433333333333333,
+          "recall": 0.9367816091954023,
+          "f1": 0.6877637130801688,
+          "accuracy": 0.9334382729930291,
+          "fp": 274,
+          "fn": 22,
+          "tp": 326,
+          "cost_usd_per_1k_pairs": 0.0650552057566899,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 2
+        },
+        "clef_flash": {
+          "precision": 0.28858447488584477,
+          "recall": 0.9080459770114943,
+          "f1": 0.437976437976438,
+          "accuracy": 0.8176298628288734,
+          "fp": 779,
+          "fn": 32,
+          "tp": 316,
+          "cost_usd_per_1k_pairs": 0.024577480548684506,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        },
+        "kev": {
+          "precision": 0.3775633293124246,
+          "recall": 0.8994252873563219,
+          "f1": 0.5318606627017842,
+          "accuracy": 0.8760962446593209,
+          "fp": 516,
+          "fn": 35,
+          "tp": 313,
+          "cost_usd_per_1k_pairs": 0.022754583764335506,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 3
+        },
+        "argon4": {
+          "precision": 0.6735112936344969,
+          "recall": 0.9425287356321839,
+          "f1": 0.7856287425149701,
+          "accuracy": 0.9597481448167304,
+          "fp": 159,
+          "fn": 20,
+          "tp": 328,
+          "cost_usd_per_1k_pairs": 0.8980033730604902,
+          "imputed_cost_calls": 0,
+          "partial_attempt_cost_calls": 0
+        }
+      },
+      "routes": {
+        "0.05": {
+          "confidence": {
+            "precision": 0.5332252836304701,
+            "recall": 0.9454022988505747,
+            "f1": 0.6818652849740933,
+            "accuracy": 0.9309646953002024,
+            "fp": 288,
+            "fn": 19,
+            "tp": 329,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.015128738475376659,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "luna_decisions": 222
+            }
+          },
+          "gain": {
+            "precision": 0.5364238410596026,
+            "recall": 0.9310344827586207,
+            "f1": 0.680672268907563,
+            "accuracy": 0.931639307398246,
+            "fp": 280,
+            "fn": 24,
+            "tp": 324,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.014709830447492694,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "jev": 45,
+              "clef_flash": 22,
+              "luna_decisions": 127,
+              "kev": 6,
+              "clef": 22
+            }
+          },
+          "costaware": {
+            "precision": 0.5650623885918004,
+            "recall": 0.9109195402298851,
+            "f1": 0.6974697469746974,
+            "accuracy": 0.9381605576793344,
+            "fp": 244,
+            "fn": 31,
+            "tp": 317,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.013544091297503936,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "kev": 48,
+              "luna_decisions": 31,
+              "clef_flash": 63,
+              "jev": 80
+            }
+          },
+          "random_mean": {
+            "f1": 0.7062761251287771,
+            "precision": 0.5762554665778998,
+            "recall": 0.9120689655172415,
+            "cost_usd_per_1k_pairs": 0.015269199460310324
+          },
+          "frontier_confidence": {
+            "precision": 0.6094339622641509,
+            "recall": 0.9281609195402298,
+            "f1": 0.7357630979498861,
+            "accuracy": 0.947829997751293,
+            "fp": 207,
+            "fn": 25,
+            "tp": 323,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.06787407240836521,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          },
+          "frontier_risk": {
+            "precision": 0.6257309941520468,
+            "recall": 0.9224137931034483,
+            "f1": 0.7456445993031359,
+            "accuracy": 0.9507533168428154,
+            "fp": 192,
+            "fn": 27,
+            "tp": 321,
+            "calls": 4669,
+            "extra_calls": 222,
+            "cost_usd_per_1k_pairs": 0.06166022037328537,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          }
+        },
+        "0.1": {
+          "confidence": {
+            "precision": 0.5272435897435898,
+            "recall": 0.9454022988505747,
+            "f1": 0.676954732510288,
+            "accuracy": 0.9293906004047673,
+            "fp": 295,
+            "fn": 19,
+            "tp": 329,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.0183551382954801,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "luna_decisions": 445
+            }
+          },
+          "gain": {
+            "precision": 0.5355371900826447,
+            "recall": 0.9310344827586207,
+            "f1": 0.6799580272822665,
+            "accuracy": 0.9314144366988981,
+            "fp": 281,
+            "fn": 24,
+            "tp": 324,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.01751156554980886,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "jev": 98,
+              "clef_flash": 85,
+              "luna_decisions": 168,
+              "kev": 31,
+              "clef": 63
+            }
+          },
+          "costaware": {
+            "precision": 0.5620567375886525,
+            "recall": 0.9109195402298851,
+            "f1": 0.6951754385964912,
+            "accuracy": 0.9374859455812907,
+            "fp": 247,
+            "fn": 31,
+            "tp": 317,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.015139890263098716,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "clef_flash": 159,
+              "jev": 133,
+              "luna_decisions": 59,
+              "kev": 92,
+              "clef": 2
+            }
+          },
+          "random_mean": {
+            "f1": 0.7047458606219068,
+            "precision": 0.5730949837101074,
+            "recall": 0.9149425287356323,
+            "cost_usd_per_1k_pairs": 0.01859221722509557
+          },
+          "frontier_confidence": {
+            "precision": 0.651394422310757,
+            "recall": 0.9396551724137931,
+            "f1": 0.7694117647058824,
+            "accuracy": 0.9559253429278165,
+            "fp": 175,
+            "fn": 21,
+            "tp": 327,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.11918214526647179,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          },
+          "frontier_risk": {
+            "precision": 0.6772151898734177,
+            "recall": 0.9224137931034483,
+            "f1": 0.781021897810219,
+            "accuracy": 0.9595232741173825,
+            "fp": 153,
+            "fn": 27,
+            "tp": 321,
+            "calls": 4892,
+            "extra_calls": 445,
+            "cost_usd_per_1k_pairs": 0.11789565999550257,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          }
+        },
+        "0.2": {
+          "confidence": {
+            "precision": 0.5272435897435898,
+            "recall": 0.9454022988505747,
+            "f1": 0.676954732510288,
+            "accuracy": 0.9293906004047673,
+            "fp": 295,
+            "fn": 19,
+            "tp": 329,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.02511924893186418,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "luna_decisions": 889
+            }
+          },
+          "gain": {
+            "precision": 0.5347682119205298,
+            "recall": 0.9281609195402298,
+            "f1": 0.6785714285714286,
+            "accuracy": 0.9311895659995503,
+            "fp": 281,
+            "fn": 25,
+            "tp": 323,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.02517187002473578,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "jev": 165,
+              "clef_flash": 235,
+              "luna_decisions": 204,
+              "kev": 78,
+              "clef": 207
+            }
+          },
+          "costaware": {
+            "precision": 0.5612788632326821,
+            "recall": 0.9080459770114943,
+            "f1": 0.6937431394072447,
+            "accuracy": 0.9372610748819429,
+            "fp": 247,
+            "fn": 32,
+            "tp": 316,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.018870427704070162,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "clef_flash": 359,
+              "jev": 228,
+              "luna_decisions": 111,
+              "kev": 176,
+              "clef": 15
+            }
+          },
+          "random_mean": {
+            "f1": 0.7015009191950049,
+            "precision": 0.5674908697857914,
+            "recall": 0.9183908045977012,
+            "cost_usd_per_1k_pairs": 0.024931801214301778
+          },
+          "frontier_confidence": {
+            "precision": 0.665314401622718,
+            "recall": 0.9425287356321839,
+            "f1": 0.7800237812128419,
+            "accuracy": 0.9583989206206431,
+            "fp": 165,
+            "fn": 20,
+            "tp": 328,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.2226370586912525,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          },
+          "frontier_risk": {
+            "precision": 0.6756198347107438,
+            "recall": 0.9396551724137931,
+            "f1": 0.7860576923076923,
+            "accuracy": 0.9599730155160783,
+            "fp": 157,
+            "fn": 21,
+            "tp": 327,
+            "calls": 5336,
+            "extra_calls": 889,
+            "cost_usd_per_1k_pairs": 0.2190418259500787,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          }
+        },
+        "0.4": {
+          "confidence": {
+            "precision": 0.5272435897435898,
+            "recall": 0.9454022988505747,
+            "f1": 0.676954732510288,
+            "accuracy": 0.9293906004047673,
+            "fp": 295,
+            "fn": 19,
+            "tp": 329,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.03912095794917922,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "luna_decisions": 1779
+            }
+          },
+          "gain": {
+            "precision": 0.5347682119205298,
+            "recall": 0.9281609195402298,
+            "f1": 0.6785714285714286,
+            "accuracy": 0.9311895659995503,
+            "fp": 281,
+            "fn": 25,
+            "tp": 323,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.045589785923094234,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 75,
+            "expert_counts": {
+              "jev": 295,
+              "clef_flash": 356,
+              "luna_decisions": 442,
+              "kev": 126,
+              "clef": 560
+            }
+          },
+          "costaware": {
+            "precision": 0.5612788632326821,
+            "recall": 0.9080459770114943,
+            "f1": 0.6937431394072447,
+            "accuracy": 0.9372610748819429,
+            "fp": 247,
+            "fn": 32,
+            "tp": 316,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.032894866201933895,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74,
+            "expert_counts": {
+              "clef_flash": 680,
+              "jev": 371,
+              "luna_decisions": 337,
+              "kev": 197,
+              "clef": 194
+            }
+          },
+          "random_mean": {
+            "f1": 0.6965961475269659,
+            "precision": 0.5585543096237544,
+            "recall": 0.925287356321839,
+            "cost_usd_per_1k_pairs": 0.03798597481448167
+          },
+          "frontier_confidence": {
+            "precision": 0.665314401622718,
+            "recall": 0.9425287356321839,
+            "f1": 0.7800237812128419,
+            "accuracy": 0.9583989206206431,
+            "fp": 165,
+            "fn": 20,
+            "tp": 328,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.40678277490442993,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          },
+          "frontier_risk": {
+            "precision": 0.6728395061728395,
+            "recall": 0.9396551724137931,
+            "f1": 0.7841726618705036,
+            "accuracy": 0.9595232741173825,
+            "fp": 159,
+            "fn": 21,
+            "tp": 327,
+            "calls": 6226,
+            "extra_calls": 1779,
+            "cost_usd_per_1k_pairs": 0.4014630087699573,
+            "imputed_cost_calls": 0,
+            "partial_attempt_cost_calls": 74
+          }
+        }
+      },
+      "full_ensemble": {
+        "precision": 0.5701754385964912,
+        "recall": 0.9339080459770115,
+        "f1": 0.7080610021786492,
+        "accuracy": 0.9397346525747695,
+        "fp": 245,
+        "fn": 23,
+        "tp": 325,
+        "calls": 26682,
+        "extra_calls": 22235,
+        "cost_usd_per_1k_pairs": 0.31573998785698226,
+        "imputed_cost_calls": 0,
+        "partial_attempt_cost_calls": 81,
+        "selective": {
+          "auto_positive": 247,
+          "positive_precision": 0.8299595141700404,
+          "positive_recall": 0.5890804597701149,
+          "auto_negative": 3791,
+          "negative_precision": 0.9965708256396729,
+          "review": 409,
+          "coverage": 0.9080278839667192
+        },
+        "brier": 0.03817131158131505
+      },
+      "gain_vs_confidence_f1_ci_20pct": [
+        -0.006448545327825228,
+        0.010489432999681936
+      ]
+    }
+  }
+}

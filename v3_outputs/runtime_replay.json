@@ -1,0 +1,19 @@
+{
+  "cold": {
+    "new_calls": 4725,
+    "cache_hits": 0,
+    "recorded_new_cost": 0.2635962400000001,
+    "failed_pairs": [],
+    "auto_merge_allowed": false
+  },
+  "warm": {
+    "new_calls": 0,
+    "cache_hits": 4725,
+    "recorded_new_cost": 0.0,
+    "failed_pairs": [],
+    "auto_merge_allowed": false
+  },
+  "cold_f1": 0.9098277608915907,
+  "escalated": 225,
+  "note": "Published model trace worker, not live provider calls. Warm run cache hit test, no claimed API bill."
+}

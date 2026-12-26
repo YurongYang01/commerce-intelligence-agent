@@ -1,0 +1,74 @@
+{
+  "wdc-test2": {
+    "difference_vs_calibrated_primary_f1": 0.02926095927215744,
+    "ci_vs_primary": [
+      0.011948237376440027,
+      0.047444827014434934
+    ],
+    "difference_vs_full_argon_f1": 0.007463937664458076,
+    "ci_vs_full_argon": [
+      -0.000907092616790031,
+      0.017137229871176423
+    ]
+  },
+  "wdc-test3": {
+    "difference_vs_calibrated_primary_f1": 0.03273964999347001,
+    "ci_vs_primary": [
+      0.015062854282615187,
+      0.04937141198102399
+    ],
+    "difference_vs_full_argon_f1": 0.0060689388708033976,
+    "ci_vs_full_argon": [
+      -0.0023416464563620677,
+      0.014985636107630039
+    ]
+  },
+  "billiger-de-test2": {
+    "difference_vs_calibrated_primary_f1": 0.030502665893759162,
+    "ci_vs_primary": [
+      0.012216885586483253,
+      0.044649242817690823
+    ],
+    "difference_vs_full_argon_f1": -0.04768818924336016,
+    "ci_vs_full_argon": [
+      -0.06564751861467125,
+      -0.027554112213007995
+    ]
+  },
+  "billiger-de-test3": {
+    "difference_vs_calibrated_primary_f1": 0.027383209681729692,
+    "ci_vs_primary": [
+      0.009330338807363165,
+      0.04263878165967214
+    ],
+    "difference_vs_full_argon_f1": -0.04986564456508391,
+    "ci_vs_full_argon": [
+      -0.0675941157357532,
+      -0.029522229762570816
+    ]
+  },
+  "dn7-walmart-amazon-test2": {
+    "difference_vs_calibrated_primary_f1": 0.0476082115631552,
+    "ci_vs_primary": [
+      0.00605695077119795,
+      0.08862012521173104
+    ],
+    "difference_vs_full_argon_f1": -0.0010240072818294976,
+    "ci_vs_full_argon": [
+      -0.009346669436954247,
+      0.006609181851127381
+    ]
+  },
+  "dn7-walmart-amazon-test3": {
+    "difference_vs_calibrated_primary_f1": 0.05312971062841321,
+    "ci_vs_primary": [
+      0.01084929288652848,
+      0.09299205724280454
+    ],
+    "difference_vs_full_argon_f1": -0.003208086134915411,
+    "ci_vs_full_argon": [
+      -0.01031425969260509,
+      0.0
+    ]
+  }
+}
