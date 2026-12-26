@@ -1,0 +1,185 @@
+{
+  "model": "qwen4-35b-a3b",
+  "test_count": 1200,
+  "test_positives": 124,
+  "threshold": 0.55,
+  "base": {
+    "precision": 0.9385964912280702,
+    "recall": 0.8629032258064516,
+    "f1": 0.8991596638655462,
+    "accuracy": 0.98,
+    "fp": 7,
+    "fn": 17,
+    "tp": 107
+  },
+  "cascade": {
+    "precision": 0.9196428571428571,
+    "recall": 0.8306451612903226,
+    "f1": 0.8728813559322034,
+    "accuracy": 0.975,
+    "fp": 9,
+    "fn": 21,
+    "tp": 103
+  },
+  "coverage": 0.9933333333333333,
+  "stage_usage": {
+    "pilot_single": {
+      "http_calls": 16,
+      "valid_batches": 16,
+      "valid_pairs": 16,
+      "usage": {
+        "input_tokens": 7901,
+        "output_tokens": 115,
+        "reasoning_tokens": 0,
+        "equivalent_yuan": 0.0034364
+      },
+      "p50_batch_seconds": 3.71322898849985,
+      "p95_batch_seconds": 6.468424286249501
+    },
+    "pilot_batch": {
+      "http_calls": 2,
+      "valid_batches": 2,
+      "valid_pairs": 16,
+      "usage": {
+        "input_tokens": 4101,
+        "output_tokens": 50,
+        "reasoning_tokens": 0,
+        "equivalent_yuan": 0.0017604
+      },
+      "p50_batch_seconds": 8.103149543999734,
+      "p95_batch_seconds": 12.47353545089959
+    },
+    "validation": {
+      "http_calls": 45,
+      "valid_batches": 45,
+      "valid_pairs": 360,
+      "usage": {
+        "input_tokens": 81275,
+        "output_tokens": 996,
+        "reasoning_tokens": 0,
+        "equivalent_yuan": 0.0349004
+      },
+      "p50_batch_seconds": 4.135096360999341,
+      "p95_batch_seconds": 7.074664233000112
+    },
+    "test": {
+      "http_calls": 150,
+      "valid_batches": 149,
+      "valid_pairs": 1192,
+      "usage": {
+        "input_tokens": 272570,
+        "output_tokens": 3291,
+        "reasoning_tokens": 0,
+        "equivalent_yuan": 0.1169264
+      },
+      "p50_batch_seconds": 4.232395096500113,
+      "p95_batch_seconds": 7.315036958199787
+    },
+    "thinking_escalation": {
+      "http_calls": 60,
+      "valid_batches": 57,
+      "valid_pairs": 57,
+      "usage": {
+        "input_tokens": 24342,
+        "output_tokens": 16459,
+        "reasoning_tokens": 16009,
+        "equivalent_yuan": 0.0492384
+      },
+      "p50_batch_seconds": 6.752795684000375,
+      "p95_batch_seconds": 13.011781054649823
+    }
+  },
+  "reported_total_usage": {
+    "input_tokens": 390909,
+    "output_tokens": 20921,
+    "reasoning_tokens": 16009,
+    "equivalent_yuan": 0.206574,
+    "requests": 274,
+    "success_http": 274,
+    "errors": 0
+  },
+  "base_equivalent_yuan_per_1k_pairs": 0.09743866666666667,
+  "cascade_equivalent_yuan_per_1k_pairs": 0.1384706666666667,
+  "thinking_reasoning_tokens": 16009,
+  "base_brier_self_scores": 0.018838255033557044,
+  "same_sample_historical_comparators": {
+    "pplx_calibrated_trace": {
+      "precision": 0.9203539823008849,
+      "recall": 0.8387096774193549,
+      "f1": 0.8776371308016878,
+      "accuracy": 0.9758333333333333,
+      "fp": 9,
+      "fn": 20,
+      "tp": 104
+    },
+    "v3_5pct_trace": {
+      "precision": 0.923728813559322,
+      "recall": 0.8790322580645161,
+      "f1": 0.9008264462809917,
+      "accuracy": 0.98,
+      "fp": 9,
+      "fn": 15,
+      "tp": 109
+    },
+    "argon_full_trace": {
+      "precision": 0.9310344827586207,
+      "recall": 0.8709677419354839,
+      "f1": 0.9,
+      "accuracy": 0.98,
+      "fp": 8,
+      "fn": 16,
+      "tp": 108
+    }
+  },
+  "test_wall_seconds": 79.94253813600062,
+  "escalation": {
+    "requested": 60,
+    "valid": 57,
+    "threshold_used": 0.55,
+    "thinking_wall_seconds": 91.81807679600024,
+    "cascade": {
+      "valid": 1192,
+      "planned": 1200,
+      "coverage": 0.9933333333333333,
+      "positives": 124,
+      "precision": 0.9196428571428571,
+      "recall": 0.8306451612903226,
+      "f1": 0.8728813559322034,
+      "accuracy": 0.9748322147651006,
+      "fp": 9,
+      "fn": 21,
+      "full_missing_as_negative_f1": 0.8728813559322034,
+      "full_label_pos": 124
+    },
+    "base_same_subset": {
+      "valid": 60,
+      "planned": 60,
+      "coverage": 1.0,
+      "positives": 45,
+      "precision": 0.8627450980392157,
+      "recall": 0.9777777777777777,
+      "f1": 0.9166666666666666,
+      "accuracy": 0.8666666666666667,
+      "fp": 7,
+      "fn": 1,
+      "full_missing_as_negative_f1": 0.9166666666666666,
+      "full_label_pos": 45
+    },
+    "thinking_same_subset": {
+      "valid": 57,
+      "planned": 60,
+      "coverage": 0.95,
+      "positives": 42,
+      "precision": 0.8043478260869565,
+      "recall": 0.8809523809523809,
+      "f1": 0.8409090909090909,
+      "accuracy": 0.7543859649122807,
+      "fp": 9,
+      "fn": 5,
+      "full_missing_as_negative_f1": 0.8131868131868132,
+      "full_label_pos": 45
+    },
+    "note": "Same Qwen model with thinking enabled; uncertainty from self-reported scores, not native decision probabilities."
+  },
+  "note": "Actual Qwen API calls, same-sample comparators are historical trace replay. Self-reported match score is not a native probability. Listed yuan equivalent ignores discounts/free quotas, not an actual bill."
+}

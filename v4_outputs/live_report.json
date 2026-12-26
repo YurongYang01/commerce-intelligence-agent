@@ -1,0 +1,143 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1/responses",
+  "method": "Real Responses API, 8 pairs per call, non-thinking scores; validation-only threshold; uniform 1200 heldout sample (not full benchmark).",
+  "probe": {
+    "ok": true,
+    "status": "completed",
+    "model": "qwen4-35b-a3b",
+    "usage": {
+      "input_tokens": 720,
+      "output_tokens": 10,
+      "reasoning_tokens": 0,
+      "equivalent_yuan": 0.000312
+    },
+    "seconds": 2.9725252519992864,
+    "scores": [
+      92,
+      0
+    ],
+    "valid": true
+  },
+  "pilot": {
+    "single": {
+      "valid": 16,
+      "planned": 16,
+      "coverage": 1.0,
+      "positives": 8,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "accuracy": 0.75,
+      "fp": 0,
+      "fn": 4,
+      "full_missing_as_negative_f1": 0.6666666666666666,
+      "full_label_pos": 8
+    },
+    "batch": {
+      "valid": 16,
+      "planned": 16,
+      "coverage": 1.0,
+      "positives": 8,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "accuracy": 0.75,
+      "fp": 0,
+      "fn": 4,
+      "full_missing_as_negative_f1": 0.6666666666666666,
+      "full_label_pos": 8
+    },
+    "single_seconds": 14.138625300999593,
+    "batch_seconds": 12.968574022000212
+  },
+  "validation": {
+    "valid": 360,
+    "planned": 360,
+    "coverage": 1.0,
+    "positives": 38,
+    "precision": 0.875,
+    "recall": 0.7368421052631579,
+    "f1": 0.8,
+    "accuracy": 0.9611111111111111,
+    "fp": 4,
+    "fn": 10,
+    "full_missing_as_negative_f1": 0.8,
+    "full_label_pos": 38
+  },
+  "threshold": 0.55,
+  "test_base": {
+    "valid": 1192,
+    "planned": 1200,
+    "coverage": 0.9933333333333333,
+    "positives": 124,
+    "precision": 0.9385964912280702,
+    "recall": 0.8629032258064516,
+    "f1": 0.8991596638655462,
+    "accuracy": 0.9798657718120806,
+    "fp": 7,
+    "fn": 17,
+    "full_missing_as_negative_f1": 0.8991596638655462,
+    "full_label_pos": 124
+  },
+  "test_wall_seconds": 79.94253813600062,
+  "totals": {
+    "input_tokens": 390909,
+    "output_tokens": 20921,
+    "reasoning_tokens": 16009,
+    "equivalent_yuan": 0.206574,
+    "requests": 274,
+    "success_http": 274,
+    "errors": 0
+  },
+  "escalation": {
+    "requested": 60,
+    "valid": 57,
+    "threshold_used": 0.55,
+    "thinking_wall_seconds": 91.81807679600024,
+    "cascade": {
+      "valid": 1192,
+      "planned": 1200,
+      "coverage": 0.9933333333333333,
+      "positives": 124,
+      "precision": 0.9196428571428571,
+      "recall": 0.8306451612903226,
+      "f1": 0.8728813559322034,
+      "accuracy": 0.9748322147651006,
+      "fp": 9,
+      "fn": 21,
+      "full_missing_as_negative_f1": 0.8728813559322034,
+      "full_label_pos": 124
+    },
+    "base_same_subset": {
+      "valid": 60,
+      "planned": 60,
+      "coverage": 1.0,
+      "positives": 45,
+      "precision": 0.8627450980392157,
+      "recall": 0.9777777777777777,
+      "f1": 0.9166666666666666,
+      "accuracy": 0.8666666666666667,
+      "fp": 7,
+      "fn": 1,
+      "full_missing_as_negative_f1": 0.9166666666666666,
+      "full_label_pos": 45
+    },
+    "thinking_same_subset": {
+      "valid": 57,
+      "planned": 60,
+      "coverage": 0.95,
+      "positives": 42,
+      "precision": 0.8043478260869565,
+      "recall": 0.8809523809523809,
+      "f1": 0.8409090909090909,
+      "accuracy": 0.7543859649122807,
+      "fp": 9,
+      "fn": 5,
+      "full_missing_as_negative_f1": 0.8131868131868132,
+      "full_label_pos": 45
+    },
+    "note": "Same Qwen model with thinking enabled; uncertainty from self-reported scores, not native decision probabilities."
+  },
+  "stopped": false
+}
