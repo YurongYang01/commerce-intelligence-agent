@@ -1,0 +1,15 @@
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.venv/
+v3_data/
+data/
+outputs/
+v4_outputs/*.jsonl
+*.log
+*.part
