@@ -1,0 +1,427 @@
+{
+  "audit": {
+    "archive_sha256": "78a18ef26866d0979a8d3d802b52e74cdfcd96c52ce97e04375c9f830a3c39d3",
+    "table_A": 5000,
+    "table_B": 5000,
+    "dev_pairs": 8476,
+    "filtered_validation_pairs": 7184,
+    "filtered_validation_positives": 2769,
+    "train_test_overlap_left": 362,
+    "train_test_overlap_right": 296,
+    "validation_test_overlap_left": 320,
+    "validation_test_overlap_right": 244,
+    "train_validation_overlap_left": 3523,
+    "train_validation_overlap_right": 2718,
+    "direction": "A to B",
+    "feature_allowlist": [
+      "brand",
+      "title",
+      "description",
+      "price",
+      "pricecurrency"
+    ],
+    "benchmark_source": "https://webdatacommons.org/largescaleproductcorpus/wdc-block/",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "machine": "x86_64"
+  },
+  "static": {
+    "word": {
+      "base": "word",
+      "method": "single",
+      "mode": "calls",
+      "work": {
+        "queries": 3149,
+        "ranking_calls": 3149,
+        "alt_calls": 0,
+        "base_postings": 28021141,
+        "alt_postings": 0,
+        "postings": 28021141,
+        "score_slots": 15745000,
+        "ranking_wall_s": 1.8120988949999628,
+        "possible_alt_postings": null,
+        "index_build_s": 0.680442069000037
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 753,
+          "positive_total": 2769,
+          "recall": 0.27193932827735645,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 224,
+          "labeled_pair_precision": 0.7707267144319345,
+          "candidates": 15745,
+          "cluster_bootstrap_ci": [
+            0.2551810453486405,
+            0.2894126610379117
+          ]
+        },
+        "14": {
+          "positive_hits": 1618,
+          "positive_total": 2769,
+          "recall": 0.5843264716504153,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 648,
+          "labeled_pair_precision": 0.7140335392762577,
+          "candidates": 44086,
+          "cluster_bootstrap_ci": [
+            0.5637383597156409,
+            0.6061211736494093
+          ]
+        },
+        "50": {
+          "positive_hits": 2386,
+          "positive_total": 2769,
+          "recall": 0.8616829180209462,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 1200,
+          "labeled_pair_precision": 0.6653653095370887,
+          "candidates": 157450,
+          "cluster_bootstrap_ci": [
+            0.8471757095673387,
+            0.8754688355003473
+          ]
+        }
+      }
+    },
+    "char": {
+      "base": "char",
+      "method": "single",
+      "mode": "calls",
+      "work": {
+        "queries": 3149,
+        "ranking_calls": 3149,
+        "alt_calls": 0,
+        "base_postings": 406082067,
+        "alt_postings": 0,
+        "postings": 406082067,
+        "score_slots": 15745000,
+        "ranking_wall_s": 7.329819198999985,
+        "possible_alt_postings": null,
+        "index_build_s": 1.1862203210000644
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 764,
+          "positive_total": 2769,
+          "recall": 0.27591188154568436,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 197,
+          "labeled_pair_precision": 0.7950052029136316,
+          "candidates": 15745,
+          "cluster_bootstrap_ci": [
+            0.2590757535342758,
+            0.2929996407220753
+          ]
+        },
+        "14": {
+          "positive_hits": 1538,
+          "positive_total": 2769,
+          "recall": 0.5554351751534851,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 553,
+          "labeled_pair_precision": 0.735533237685318,
+          "candidates": 44086,
+          "cluster_bootstrap_ci": [
+            0.5354281400561933,
+            0.5756906652889944
+          ]
+        },
+        "50": {
+          "positive_hits": 2136,
+          "positive_total": 2769,
+          "recall": 0.771397616468039,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 1027,
+          "labeled_pair_precision": 0.6753082516598167,
+          "candidates": 157450,
+          "cluster_bootstrap_ci": [
+            0.7515379249257507,
+            0.7891799199921944
+          ]
+        }
+      }
+    },
+    "fused": {
+      "base": "word",
+      "method": "fused",
+      "mode": "calls",
+      "work": {
+        "queries": 3149,
+        "ranking_calls": 6298,
+        "alt_calls": 3149,
+        "base_postings": 28021141,
+        "alt_postings": 406082067,
+        "postings": 434103208,
+        "score_slots": 31490000,
+        "ranking_wall_s": 8.811672026999986,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8666623900001014
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 766,
+          "positive_total": 2769,
+          "recall": 0.27663416395810764,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 218,
+          "labeled_pair_precision": 0.7784552845528455,
+          "candidates": 15745,
+          "cluster_bootstrap_ci": [
+            0.2592326998924346,
+            0.2929094926775725
+          ]
+        },
+        "14": {
+          "positive_hits": 1591,
+          "positive_total": 2769,
+          "recall": 0.5745756590827014,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 595,
+          "labeled_pair_precision": 0.7278133577310155,
+          "candidates": 44086,
+          "cluster_bootstrap_ci": [
+            0.5552308398806926,
+            0.5951822259448748
+          ]
+        },
+        "50": {
+          "positive_hits": 2289,
+          "positive_total": 2769,
+          "recall": 0.8266522210184182,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 1138,
+          "labeled_pair_precision": 0.6679311351035891,
+          "candidates": 157450,
+          "cluster_bootstrap_ci": [
+            0.8105091538294135,
+            0.8420225858023178
+          ]
+        }
+      }
+    }
+  },
+  "routes": {
+    "route_random": {
+      "base": "word",
+      "method": "random",
+      "mode": "calls",
+      "work": {
+        "queries": 3149,
+        "ranking_calls": 3936,
+        "alt_calls": 787,
+        "base_postings": 28021141,
+        "alt_postings": 101640304,
+        "postings": 129661445,
+        "score_slots": 19680000,
+        "ranking_wall_s": 3.559004658000049,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8666623900001014
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 761,
+          "positive_total": 2769,
+          "recall": 0.27482845792704946,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 220,
+          "labeled_pair_precision": 0.7757390417940877,
+          "candidates": 15745,
+          "cluster_bootstrap_ci": [
+            0.2578210134128167,
+            0.29193975121765886
+          ]
+        },
+        "14": {
+          "positive_hits": 1613,
+          "positive_total": 2769,
+          "recall": 0.5825207656193572,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 637,
+          "labeled_pair_precision": 0.7168888888888889,
+          "candidates": 44086,
+          "cluster_bootstrap_ci": [
+            0.5623409669211196,
+            0.6029785363147956
+          ]
+        },
+        "50": {
+          "positive_hits": 2368,
+          "positive_total": 2769,
+          "recall": 0.8551823763091368,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 1184,
+          "labeled_pair_precision": 0.6666666666666666,
+          "candidates": 157450,
+          "cluster_bootstrap_ci": [
+            0.8410064818149082,
+            0.8696145537086766
+          ]
+        }
+      }
+    },
+    "route_margin": {
+      "base": "word",
+      "method": "margin",
+      "mode": "calls",
+      "work": {
+        "queries": 3149,
+        "ranking_calls": 3936,
+        "alt_calls": 787,
+        "base_postings": 28021141,
+        "alt_postings": 116711824,
+        "postings": 144732965,
+        "score_slots": 19680000,
+        "ranking_wall_s": 3.87671416399985,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8666623900001014
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 765,
+          "positive_total": 2769,
+          "recall": 0.27627302275189597,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 230,
+          "labeled_pair_precision": 0.7688442211055276,
+          "candidates": 15745,
+          "cluster_bootstrap_ci": [
+            0.258784898979152,
+            0.29366294437172014
+          ]
+        },
+        "14": {
+          "positive_hits": 1619,
+          "positive_total": 2769,
+          "recall": 0.584687612856627,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 632,
+          "labeled_pair_precision": 0.7192358951577077,
+          "candidates": 44086,
+          "cluster_bootstrap_ci": [
+            0.5643400169597506,
+            0.6059111677486815
+          ]
+        },
+        "50": {
+          "positive_hits": 2347,
+          "positive_total": 2769,
+          "recall": 0.8475984109786927,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 1167,
+          "labeled_pair_precision": 0.6678998292544109,
+          "candidates": 157450,
+          "cluster_bootstrap_ci": [
+            0.8315904418921549,
+            0.8617286884964579
+          ]
+        }
+      }
+    },
+    "route_manager": {
+      "base": "word",
+      "method": "manager",
+      "mode": "calls",
+      "work": {
+        "queries": 3149,
+        "ranking_calls": 3936,
+        "alt_calls": 787,
+        "base_postings": 28021141,
+        "alt_postings": 116517778,
+        "postings": 144538919,
+        "score_slots": 19680000,
+        "ranking_wall_s": 3.716319907999832,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8666623900001014
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 765,
+          "positive_total": 2769,
+          "recall": 0.27627302275189597,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 230,
+          "labeled_pair_precision": 0.7688442211055276,
+          "candidates": 15745,
+          "cluster_bootstrap_ci": [
+            0.258784898979152,
+            0.29366294437172014
+          ]
+        },
+        "14": {
+          "positive_hits": 1620,
+          "positive_total": 2769,
+          "recall": 0.5850487540628385,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 632,
+          "labeled_pair_precision": 0.7193605683836589,
+          "candidates": 44086,
+          "cluster_bootstrap_ci": [
+            0.5648493728010658,
+            0.6063964557102532
+          ]
+        },
+        "50": {
+          "positive_hits": 2347,
+          "positive_total": 2769,
+          "recall": 0.8475984109786927,
+          "missing_positive_offers": 0,
+          "unseen_hits": 0,
+          "unseen_total": 0,
+          "labeled_negative_hits": 1168,
+          "labeled_pair_precision": 0.6677098150782361,
+          "candidates": 157450,
+          "cluster_bootstrap_ci": [
+            0.8315904418921549,
+            0.8617286884964579
+          ]
+        }
+      }
+    }
+  },
+  "frozen": {
+    "base": "word",
+    "k": [
+      5,
+      14,
+      50
+    ],
+    "fraction": 0.25,
+    "code_sha": "caab23063942716bca29afa4e155c9f1daf454ee4fbee7954d1aa6826f0b6d5b",
+    "archive_sha256": "78a18ef26866d0979a8d3d802b52e74cdfcd96c52ce97e04375c9f830a3c39d3"
+  }
+}

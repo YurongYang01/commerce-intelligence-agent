@@ -1,0 +1,673 @@
+{
+  "audit": {
+    "archive_sha256": "78a18ef26866d0979a8d3d802b52e74cdfcd96c52ce97e04375c9f830a3c39d3",
+    "table_A": 5000,
+    "table_B": 5000,
+    "dev_pairs": 8476,
+    "filtered_validation_pairs": 7184,
+    "filtered_validation_positives": 2769,
+    "train_test_overlap_left": 362,
+    "train_test_overlap_right": 296,
+    "validation_test_overlap_left": 320,
+    "validation_test_overlap_right": 244,
+    "train_validation_overlap_left": 3523,
+    "train_validation_overlap_right": 2718,
+    "direction": "A to B",
+    "feature_allowlist": [
+      "brand",
+      "title",
+      "description",
+      "price",
+      "pricecurrency"
+    ],
+    "benchmark_source": "https://webdatacommons.org/largescaleproductcorpus/wdc-block/",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "machine": "x86_64",
+    "test_pairs": 4500,
+    "test_positive_rows": 500,
+    "unique_positive_pairs": 500,
+    "unique_negative_pairs": 4000
+  },
+  "frozen": {
+    "base": "word",
+    "k": [
+      5,
+      14,
+      50
+    ],
+    "fraction": 0.25,
+    "code_sha": "caab23063942716bca29afa4e155c9f1daf454ee4fbee7954d1aa6826f0b6d5b",
+    "archive_sha256": "78a18ef26866d0979a8d3d802b52e74cdfcd96c52ce97e04375c9f830a3c39d3"
+  },
+  "results": {
+    "word": {
+      "base": "word",
+      "method": "single",
+      "mode": "calls",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 5000,
+        "alt_calls": 0,
+        "base_postings": 44997051,
+        "alt_postings": 0,
+        "postings": 44997051,
+        "score_slots": 25000000,
+        "ranking_wall_s": 2.7063078099999984,
+        "possible_alt_postings": null,
+        "index_build_s": 0.7034189199998764
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 240,
+          "positive_total": 500,
+          "recall": 0.48,
+          "missing_positive_offers": 0,
+          "unseen_hits": 162,
+          "unseen_total": 266,
+          "labeled_negative_hits": 356,
+          "labeled_pair_precision": 0.40268456375838924,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.43495,
+            0.524
+          ]
+        },
+        "14": {
+          "positive_hits": 350,
+          "positive_total": 500,
+          "recall": 0.7,
+          "missing_positive_offers": 0,
+          "unseen_hits": 214,
+          "unseen_total": 266,
+          "labeled_negative_hits": 686,
+          "labeled_pair_precision": 0.33783783783783783,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.658,
+            0.738
+          ]
+        },
+        "50": {
+          "positive_hits": 449,
+          "positive_total": 500,
+          "recall": 0.898,
+          "missing_positive_offers": 0,
+          "unseen_hits": 238,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1100,
+          "labeled_pair_precision": 0.289864428663654,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.872,
+            0.924
+          ]
+        }
+      }
+    },
+    "char": {
+      "base": "char",
+      "method": "single",
+      "mode": "calls",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 5000,
+        "alt_calls": 0,
+        "base_postings": 653827923,
+        "alt_postings": 0,
+        "postings": 653827923,
+        "score_slots": 25000000,
+        "ranking_wall_s": 11.93982793400005,
+        "possible_alt_postings": null,
+        "index_build_s": 1.1268765160000385
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 230,
+          "positive_total": 500,
+          "recall": 0.46,
+          "missing_positive_offers": 0,
+          "unseen_hits": 160,
+          "unseen_total": 266,
+          "labeled_negative_hits": 307,
+          "labeled_pair_precision": 0.42830540037243947,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.416,
+            0.5
+          ]
+        },
+        "14": {
+          "positive_hits": 325,
+          "positive_total": 500,
+          "recall": 0.65,
+          "missing_positive_offers": 0,
+          "unseen_hits": 198,
+          "unseen_total": 266,
+          "labeled_negative_hits": 598,
+          "labeled_pair_precision": 0.352112676056338,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.608,
+            0.69
+          ]
+        },
+        "50": {
+          "positive_hits": 396,
+          "positive_total": 500,
+          "recall": 0.792,
+          "missing_positive_offers": 0,
+          "unseen_hits": 215,
+          "unseen_total": 266,
+          "labeled_negative_hits": 956,
+          "labeled_pair_precision": 0.29289940828402367,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.756,
+            0.826
+          ]
+        }
+      }
+    },
+    "fused": {
+      "base": "word",
+      "method": "fused",
+      "mode": "calls",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 10000,
+        "alt_calls": 5000,
+        "base_postings": 44997051,
+        "alt_postings": 653827923,
+        "postings": 698824974,
+        "score_slots": 50000000,
+        "ranking_wall_s": 14.148075640000116,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8302954359999148
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 235,
+          "positive_total": 500,
+          "recall": 0.47,
+          "missing_positive_offers": 0,
+          "unseen_hits": 161,
+          "unseen_total": 266,
+          "labeled_negative_hits": 329,
+          "labeled_pair_precision": 0.4166666666666667,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.428,
+            0.51
+          ]
+        },
+        "14": {
+          "positive_hits": 321,
+          "positive_total": 500,
+          "recall": 0.642,
+          "missing_positive_offers": 0,
+          "unseen_hits": 200,
+          "unseen_total": 266,
+          "labeled_negative_hits": 641,
+          "labeled_pair_precision": 0.33367983367983367,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.59895,
+            0.684
+          ]
+        },
+        "50": {
+          "positive_hits": 434,
+          "positive_total": 500,
+          "recall": 0.868,
+          "missing_positive_offers": 0,
+          "unseen_hits": 235,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1052,
+          "labeled_pair_precision": 0.2920592193808883,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.838,
+            0.896
+          ]
+        }
+      }
+    },
+    "random_calls": {
+      "base": "word",
+      "method": "random",
+      "mode": "calls",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 6250,
+        "alt_calls": 1250,
+        "base_postings": 44997051,
+        "alt_postings": 163104815,
+        "postings": 208101866,
+        "score_slots": 31250000,
+        "ranking_wall_s": 6.7596209519999775,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8302954359999148
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 238,
+          "positive_total": 500,
+          "recall": 0.476,
+          "missing_positive_offers": 0,
+          "unseen_hits": 161,
+          "unseen_total": 266,
+          "labeled_negative_hits": 352,
+          "labeled_pair_precision": 0.4033898305084746,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.43,
+            0.518
+          ]
+        },
+        "14": {
+          "positive_hits": 338,
+          "positive_total": 500,
+          "recall": 0.676,
+          "missing_positive_offers": 0,
+          "unseen_hits": 206,
+          "unseen_total": 266,
+          "labeled_negative_hits": 676,
+          "labeled_pair_precision": 0.3333333333333333,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.63295,
+            0.714
+          ]
+        },
+        "50": {
+          "positive_hits": 449,
+          "positive_total": 500,
+          "recall": 0.898,
+          "missing_positive_offers": 0,
+          "unseen_hits": 239,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1088,
+          "labeled_pair_precision": 0.29212752114508783,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.87,
+            0.924
+          ]
+        }
+      }
+    },
+    "margin_calls": {
+      "base": "word",
+      "method": "margin",
+      "mode": "calls",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 6250,
+        "alt_calls": 1250,
+        "base_postings": 44997051,
+        "alt_postings": 194071702,
+        "postings": 239068753,
+        "score_slots": 31250000,
+        "ranking_wall_s": 5.956909941000049,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8302954359999148
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 238,
+          "positive_total": 500,
+          "recall": 0.476,
+          "missing_positive_offers": 0,
+          "unseen_hits": 160,
+          "unseen_total": 266,
+          "labeled_negative_hits": 351,
+          "labeled_pair_precision": 0.40407470288624786,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.432,
+            0.518
+          ]
+        },
+        "14": {
+          "positive_hits": 348,
+          "positive_total": 500,
+          "recall": 0.696,
+          "missing_positive_offers": 0,
+          "unseen_hits": 211,
+          "unseen_total": 266,
+          "labeled_negative_hits": 669,
+          "labeled_pair_precision": 0.3421828908554572,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.656,
+            0.734
+          ]
+        },
+        "50": {
+          "positive_hits": 443,
+          "positive_total": 500,
+          "recall": 0.886,
+          "missing_positive_offers": 0,
+          "unseen_hits": 239,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1084,
+          "labeled_pair_precision": 0.29011132940406026,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.858,
+            0.912
+          ]
+        }
+      }
+    },
+    "manager_calls": {
+      "base": "word",
+      "method": "manager",
+      "mode": "calls",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 6250,
+        "alt_calls": 1250,
+        "base_postings": 44997051,
+        "alt_postings": 193743887,
+        "postings": 238740938,
+        "score_slots": 31250000,
+        "ranking_wall_s": 5.983150897000087,
+        "possible_alt_postings": null,
+        "index_build_s": 1.8302954359999148
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 238,
+          "positive_total": 500,
+          "recall": 0.476,
+          "missing_positive_offers": 0,
+          "unseen_hits": 159,
+          "unseen_total": 266,
+          "labeled_negative_hits": 351,
+          "labeled_pair_precision": 0.40407470288624786,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.432,
+            0.518
+          ]
+        },
+        "14": {
+          "positive_hits": 349,
+          "positive_total": 500,
+          "recall": 0.698,
+          "missing_positive_offers": 0,
+          "unseen_hits": 211,
+          "unseen_total": 266,
+          "labeled_negative_hits": 671,
+          "labeled_pair_precision": 0.34215686274509804,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.658,
+            0.736
+          ]
+        },
+        "50": {
+          "positive_hits": 445,
+          "positive_total": 500,
+          "recall": 0.89,
+          "missing_positive_offers": 0,
+          "unseen_hits": 240,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1086,
+          "labeled_pair_precision": 0.2906596995427825,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.862,
+            0.916
+          ]
+        }
+      }
+    },
+    "random_work": {
+      "base": "word",
+      "method": "random",
+      "mode": "work",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 6250,
+        "alt_calls": 1250,
+        "base_postings": 44997051,
+        "alt_postings": 163104815,
+        "postings": 208101866,
+        "score_slots": 31250000,
+        "ranking_wall_s": 6.100665991000142,
+        "possible_alt_postings": 653827923,
+        "index_build_s": 1.8302954359999148
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 238,
+          "positive_total": 500,
+          "recall": 0.476,
+          "missing_positive_offers": 0,
+          "unseen_hits": 161,
+          "unseen_total": 266,
+          "labeled_negative_hits": 352,
+          "labeled_pair_precision": 0.4033898305084746,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.43,
+            0.518
+          ]
+        },
+        "14": {
+          "positive_hits": 338,
+          "positive_total": 500,
+          "recall": 0.676,
+          "missing_positive_offers": 0,
+          "unseen_hits": 206,
+          "unseen_total": 266,
+          "labeled_negative_hits": 676,
+          "labeled_pair_precision": 0.3333333333333333,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.63295,
+            0.714
+          ]
+        },
+        "50": {
+          "positive_hits": 449,
+          "positive_total": 500,
+          "recall": 0.898,
+          "missing_positive_offers": 0,
+          "unseen_hits": 239,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1088,
+          "labeled_pair_precision": 0.29212752114508783,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.87,
+            0.924
+          ]
+        }
+      }
+    },
+    "margin_work": {
+      "base": "word",
+      "method": "margin",
+      "mode": "work",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 5973,
+        "alt_calls": 973,
+        "base_postings": 44997051,
+        "alt_postings": 163456020,
+        "postings": 208453071,
+        "score_slots": 29865000,
+        "ranking_wall_s": 5.967280640000126,
+        "possible_alt_postings": 653827923,
+        "index_build_s": 1.8302954359999148
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 235,
+          "positive_total": 500,
+          "recall": 0.47,
+          "missing_positive_offers": 0,
+          "unseen_hits": 158,
+          "unseen_total": 266,
+          "labeled_negative_hits": 353,
+          "labeled_pair_precision": 0.39965986394557823,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.426,
+            0.5130499999999998
+          ]
+        },
+        "14": {
+          "positive_hits": 347,
+          "positive_total": 500,
+          "recall": 0.694,
+          "missing_positive_offers": 0,
+          "unseen_hits": 211,
+          "unseen_total": 266,
+          "labeled_negative_hits": 672,
+          "labeled_pair_precision": 0.34052993130520115,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.654,
+            0.732
+          ]
+        },
+        "50": {
+          "positive_hits": 443,
+          "positive_total": 500,
+          "recall": 0.886,
+          "missing_positive_offers": 0,
+          "unseen_hits": 238,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1081,
+          "labeled_pair_precision": 0.29068241469816275,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.858,
+            0.912
+          ]
+        }
+      }
+    },
+    "manager_work": {
+      "base": "word",
+      "method": "manager",
+      "mode": "work",
+      "work": {
+        "queries": 5000,
+        "ranking_calls": 5962,
+        "alt_calls": 962,
+        "base_postings": 44997051,
+        "alt_postings": 163455232,
+        "postings": 208452283,
+        "score_slots": 29810000,
+        "ranking_wall_s": 6.123387607999803,
+        "possible_alt_postings": 653827923,
+        "index_build_s": 1.8302954359999148
+      },
+      "metrics": {
+        "5": {
+          "positive_hits": 239,
+          "positive_total": 500,
+          "recall": 0.478,
+          "missing_positive_offers": 0,
+          "unseen_hits": 160,
+          "unseen_total": 266,
+          "labeled_negative_hits": 350,
+          "labeled_pair_precision": 0.4057724957555178,
+          "candidates": 25000,
+          "cluster_bootstrap_ci": [
+            0.434,
+            0.52
+          ]
+        },
+        "14": {
+          "positive_hits": 348,
+          "positive_total": 500,
+          "recall": 0.696,
+          "missing_positive_offers": 0,
+          "unseen_hits": 211,
+          "unseen_total": 266,
+          "labeled_negative_hits": 673,
+          "labeled_pair_precision": 0.34084231145935356,
+          "candidates": 70000,
+          "cluster_bootstrap_ci": [
+            0.656,
+            0.734
+          ]
+        },
+        "50": {
+          "positive_hits": 445,
+          "positive_total": 500,
+          "recall": 0.89,
+          "missing_positive_offers": 0,
+          "unseen_hits": 240,
+          "unseen_total": 266,
+          "labeled_negative_hits": 1083,
+          "labeled_pair_precision": 0.2912303664921466,
+          "candidates": 250000,
+          "cluster_bootstrap_ci": [
+            0.862,
+            0.916
+          ]
+        }
+      }
+    }
+  },
+  "price_replay": [
+    {
+      "case": "equal",
+      "expected": "comparable",
+      "actual": "comparable"
+    },
+    {
+      "case": "same identity wrong spec",
+      "expected": "incomparable:spec",
+      "actual": "incomparable:spec"
+    },
+    {
+      "case": "pack",
+      "expected": "incomparable:pack",
+      "actual": "incomparable:pack"
+    },
+    {
+      "case": "currency",
+      "expected": "incomparable:currency",
+      "actual": "incomparable:currency"
+    },
+    {
+      "case": "tax",
+      "expected": "incomparable:tax",
+      "actual": "incomparable:tax"
+    },
+    {
+      "case": "stale",
+      "expected": "stale",
+      "actual": "stale"
+    },
+    {
+      "case": "missing",
+      "expected": "missing:price",
+      "actual": "missing:price"
+    },
+    {
+      "case": "unknown stock",
+      "expected": "missing:stock",
+      "actual": "missing:stock"
+    },
+    {
+      "case": "out of stock",
+      "expected": "stock_unavailable",
+      "actual": "stock_unavailable"
+    },
+    {
+      "case": "uncertain",
+      "expected": "identity_unverified",
+      "actual": "identity_unverified"
+    }
+  ]
+}

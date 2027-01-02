@@ -4,7 +4,13 @@
 
 This research prototype explores a practical question: can a bounded agent turn noisy product observations into verifiable decisions, and when does escalating to a stronger or reasoning model actually help?
 
-## Latest experiment — real Qwen4-35B-A3B API
+## Latest experiment — catalog retrieval before matching (Jan 2, 2027)
+
+The new [blocking research note](BLOCKING_RESEARCH.md) studies the missing candidate-discovery stage on WDC Block: 5,000 × 5,000 catalog offers with 500 labeled positive test pairs. At 70,000 candidates, word BM25 recovered 350/500 (70.0%); the bounded Manager recovered 349/500 (69.8%) at the same candidate count but 5.31× postings visited. At 250,000 candidates, word BM25 reached 449/500 (89.8%). We keep the simpler baseline rather than claim an agent win. All runs are zero-paid-call CPU retrieval; these are not pair-classification F1 scores or live merchant results.
+
+Reproducible code, frozen calibration and aggregate results are linked in the research note. No benchmark records are distributed.
+
+## Previous experiment — real Qwen4-35B-A3B API
 
 On Dec 26, 2026, the Beijing Qwen Responses endpoint matched 1,200 sampled WDC unseen product pairs (124 positive), after calibrating on a separate 360-pair validation sample.
 
